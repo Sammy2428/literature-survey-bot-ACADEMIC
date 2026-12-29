@@ -6,9 +6,9 @@ An automated Multi-Agent System (MAS) built with **CrewAI**, **Google Gemini (`g
 
 The workflow runs three sequential agents:
 
-1. **Research Keyword Extractor** — Analyzes the research title to generate 5–7 focused academic keywords and a concise search query string for Crossref.
+1. **Research Keyword Extractor** — Analyzes the input research title to generate 5–7 focused academic keywords and a concise search query string suitable for Crossref.
 2. **Academic Paper Retriever & Relevance Filter** — Queries the live Crossref REST API (`crossref_paper_search` tool), filters out irrelevant entries, and selects the 6 most relevant papers while preserving exact titles, authors, publication years, and DOIs.
-3. **Literature Survey Writer** — Synthesizes the selected references into a clean, publication-ready `literature_survey.md` report featuring a summary table, key themes, research gaps, and references.
+3. **Literature Survey Writer** — Synthesizes the selected references into a clean, publication-ready `literature_survey.md` report featuring an overview, summary table, key themes, research gaps, and references.
 
 ## Tech Stack
 
@@ -20,7 +20,7 @@ The workflow runs three sequential agents:
 ## Files in This Repository
 
 - `literature-survey-bot.py` — Complete single-file CrewAI multi-agent script.
-- `literature_survey.md` — Sample generated literature survey output for *CropMate AI: Multi-Agent Agricultural Advisory System Using Large Language Models*.
+- `literature_survey.md` — Sample generated literature survey output produced by the bot.
 
 ## How to Run Locally
 
